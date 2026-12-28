@@ -1,0 +1,9 @@
+# Install the CUDA builds of torch and torchvision first.
+-r requirements.txt
+torch==2.6.0
+torchvision==0.21.0
+ultralytics==8.4.238
+ultralytics-thop
+loguru
+tabulate
+psutil
