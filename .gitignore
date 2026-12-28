@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+runs/
+*.pt
+*.pth
+Dataset Multi Braille Characters.zip
+.DS_Store
+.vscode/
+PaperRM_Results.zip
+PaperRM_Training_Results.zip
+.env
+.env.*
+Thumbs.db
+/recorded.zip
